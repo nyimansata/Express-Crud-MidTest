@@ -1,0 +1,133 @@
+body {
+  font-family: "Poppins", Arial, sans-serif;
+  background-color: #f7f8fa;
+  color: #333;
+  margin: 0;
+  padding: 40px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+header h1 {
+  font-size: 2rem;
+  color: #222;
+  margin-bottom: 30px;
+  text-align: center;
+  border-bottom: 3px solid #0077ff;
+  padding-bottom: 10px;
+  width: fit-content;
+}
+
+.no-bookings {
+  font-size: 1.2rem;
+  color: #777;
+  background: #fff3cd;
+  padding: 10px 20px;
+  border: 1px solid #ffeeba;
+  border-radius: 10px;
+}
+
+.bookings-grid {
+  display: grid;
+  /* grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); */
+  gap: 20px;
+  width: 100%;
+  max-width: 1100px;
+}
+
+.booking-card {
+  background: #ffffff;
+  border: 1px solid #e0e0e0;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: all 0.2s ease-in-out;
+  position: relative;
+}
+
+.booking-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.booking-id {
+  background: #0077ff;
+  color: white;
+  font-weight: bold;
+  padding: 5px 10px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  position: absolute;
+  top: 15px;
+  right: 15px;
+}
+
+.booking-body {
+  margin-top: 10px;
+}
+
+.booking-body p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.booking-body strong {
+  color: #0077ff;
+}
+
+.booking-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.btn {
+  border: none;
+  padding: 8px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.2s ease-in-out;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.edit-btn {
+  background: #0077ff;
+  color: #fff;
+  box-shadow: 0 2px 5px rgba(0, 119, 255, 0.3);
+}
+
+.edit-btn:hover {
+  background: #005fd1;
+  box-shadow: 0 3px 8px rgba(0, 119, 255, 0.4);
+  transform: scale(1.05);
+}
+
+.delete-btn {
+  background: #ff4444;
+  color: #fff;
+  box-shadow: 0 2px 5px rgba(255, 68, 68, 0.3);
+}
+
+.delete-btn:hover {
+  background: #d93636;
+  box-shadow: 0 3px 8px rgba(255, 68, 68, 0.4);
+  transform: scale(1.05);
+}
+
+@media (max-width: 600px) {
+  .booking-actions {
+    justify-content: center;
+  }
+
+  .btn {
+    width: 100px;
+    text-align: center;
+  }
+}

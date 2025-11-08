@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>User JSON Display</title>
+  </head>
+  <body>
+    <div style="padding-top: 20px; padding-left: 10rem">
+      <h1>Hello JSON</h1>
+      <pre id="json-data">Loading...</pre>
+
+      <script>
+        fetch("/api/bookings")
+          .then((res) => res.json())
+          .then((data) => {
+            const formatted = JSON.stringify(data, null, 2);
+            document.getElementById("json-data").textContent = formatted;
+          })
+          .catch((err) => {
+            document.getElementById("json-data").textContent = "Error: " + err;
+            console.error(err);
+          });
+      </script>
+    </div>
+  </body>
+</html>

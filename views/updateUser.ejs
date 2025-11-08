@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="/stylesheet/update.css" />
+  </head>
+  <body>
+    <!-- Edit Modal -->
+    <div id="editModal" class="modal hidden">
+      <div class="modal-content">
+        <h2>Edit Booking</h2>
+        <form id="editForm">
+          <input type="hidden" id="edit-id" />
+
+          <label for="edit-name">Name:</label>
+          <input type="text" id="edit-name" required />
+
+          <label for="edit-surname">Surname:</label>
+          <input type="text" id="edit-surname" required />
+
+          <label for="edit-email">Email:</label>
+          <input type="email" id="edit-email" required />
+
+          <label for="edit-message">Message:</label>
+          <textarea id="edit-message" required></textarea>
+
+          <div class="modal-actions">
+            <button type="submit" class="btn save-btn">Save</button>
+            <button type="button" class="btn cancel-btn">Cancel</button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <script src="/javascript/edit-bookings.js"></script>
+  </body>
+</html>
