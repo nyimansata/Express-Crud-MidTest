@@ -68,7 +68,8 @@ router.delete("/:id", (req, res) => {
   }
 
   const deleteIndex = products.indexOf(deleteProduct);
-  const deleteId = products.slice(deleteIndex, 1);
-  res.send(deleteId);
+  products.splice(deleteIndex, 1);
+  res.send(deleteIndex);
 });
+
 module.exports = router;
