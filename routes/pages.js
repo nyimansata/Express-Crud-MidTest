@@ -12,6 +12,17 @@ router.get("/Json", (req, res) => {
   res.render("json");
 });
 
+// orders
+router.get("/orders", (req, res) => {
+  res.render("order");
+});
+
+// product
+// orders
+router.get("/products", (req, res) => {
+  res.render("product");
+});
+
 // Update User page
 router.get("/UpdateUser", (req, res) => {
   res.render("updateUser");

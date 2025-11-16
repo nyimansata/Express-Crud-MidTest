@@ -28,12 +28,12 @@ const userInfor = [
 ];
 
 // get all users
-router.get("/api/bookings", (req, res) => {
+router.get("/", (req, res) => {
   res.send(userInfor);
 });
 
 // get user by id
-router.get("/api/bookings/:id", (req, res) => {
+router.get("/:id", (req, res) => {
   const user = userInfor.find((u) => u.id === parseInt(req.params.id));
   if (!user) return res.status(404).send("No user with that id exist");
 
@@ -52,7 +52,7 @@ const ValidateData = (data) => {
 };
 
 // create user
-router.post("/api/bookings", (req, res) => {
+router.post("/", (req, res) => {
   // validating user
   const { error } = ValidateData(req.body);
   if (error) return res.status(400).send(error.message);
@@ -69,7 +69,7 @@ router.post("/api/bookings", (req, res) => {
 });
 
 // update a user
-router.put("/api/bookings/:id", (req, res) => {
+router.put("/:id", (req, res) => {
   const updateUser = userInfor.find((u) => u.id === parseInt(req.params.id));
 
   // if (!updateUser)
@@ -84,7 +84,7 @@ router.put("/api/bookings/:id", (req, res) => {
 });
 
 // delete user
-router.delete("/api/bookings/:id", (req, res) => {
+router.delete("/:id", (req, res) => {
   const deleteUser = userInfor.find((u) => u.id === parseInt(req.params.id));
 
   if (!deleteUser) {
